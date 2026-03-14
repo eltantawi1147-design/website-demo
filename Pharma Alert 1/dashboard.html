@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PharmaAlert</title>
+
+
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>PharmaAlert</h1>
+
+<div class="card">
+
+<h2>Add Medicine</h2>
+
+<input id="medName" placeholder="Medicine Name">
+
+<select id="medType">
+
+<option value="">Select type</option>
+
+<option>Tablet</option>
+<option>Capsule</option>
+<option>Suppositories</option>
+
+<option>Syrup</option>
+<option>Oral Drops</option>
+<option>Ear Drops</option>
+<option>Eye Drops</option>
+
+<option>Vial</option>
+<option>Effervescent</option>
+
+<option>Cream</option>
+<option>Ointment</option>
+<option>Medical Lotion</option>
+
+</select>
+
+<select id="medUnit">
+
+<option>Box</option>
+
+</select>
+
+<input id="medQty" type="number" placeholder="Quantity">
+
+<input id="medExp" type="date">
+
+<input id="medRem" type="number" placeholder="Reminder months before expire">
+
+<button id="addBtn">Add Medicine</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>Dashboard</h2>
+
+<input id="search" placeholder="Search medicine">
+
+<div id="medList"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
